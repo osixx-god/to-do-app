@@ -1,0 +1,150 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: arial, sans-serif;
+  background-color: #f4f4f4;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+h1 {
+  font-size: 4rem;
+  text-align: center;
+}
+
+.app-container{
+  width: 600px;
+  max-width: 90%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.app-container > div {
+  display: flex;
+  margin-top: 12px;
+  justify-content: center;
+  gap: 2px;
+}
+
+input[type="text"] {
+  width: 100%;
+  color: hsla(0, 0%, 0%, 0.757);
+  font-size: 1.6rem;
+  border-radius: 8px;
+  padding: 10px;
+  border: 1px solid hsla(0, 0%, 53%, 0.513);
+}
+input::placeholder {
+  color: hsla(0, 0%, 0%, 0.441);
+}
+
+ol {
+  margin: 50px 0;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* background-color: hsla(143, 91%, 47%, 0); */
+  font-size: 2rem;
+  font-weight: bold;
+  padding: 8px 20px;
+  border: 2px solid rgb(188, 185, 185);
+  margin-bottom: 4px;      
+  border-radius: 8px;                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      
+}
+
+button {
+  font-size: 1.7rem;
+  font-weight: bold;
+  border-radius: 8px;
+  padding: 8px 20px;
+  border: none;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.5s ease;
+}
+.add-btn {
+  background-color: hsl(120, 100%, 25%);
+}
+.add-btn:hover {
+  background-color: hsl(120, 100%, 15%);
+}
+.delete-btn {
+  margin-left: 10px;
+  background-color: hsl(5, 92%, 30%);
+}
+.delete-btn:hover {
+  background-color: hsl(5, 92%, 40%);
+}
+.move-btn {
+  background-color: hsl(239, 66%, 40%);
+  padding: 8px 12px;
+  margin-left: 10px;
+}
+.move-btn:hover {
+  background-color: hsl(239, 66%, 55%);
+}
+
+.text {
+  padding-right: 50px;
+  flex: 1;         
+  
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        
+  /* margin: 0 auto; */
+}
+.completedText{
+  color: hsla(0, 0%, 0%, 0.409);
+  text-decoration: line-through;
+}
+.delete-btn,
+.move-btn {
+  font-size: 1.2rem;
+  padding: 8px 12px;
+}
+.btns{
+  display: flex;
+
+}
+button:disabled {
+  /* opacity: 0.4; */
+  cursor: not-allowed;
+}
+
+input[type="checkbox"]{
+  margin-right: 10px;
+}
+
+@media (max-width: 600px) {
+
+  html{
+    font-size: 14px;
+  }
+  .app-container{
+    margin: 10px;
+    width: 90%;
+
+  }
+
+  
+  h1{
+    font-size: 2rem;
+  }
+
+.delete-btn,
+.move-btn,
+.add-btn{
+  font-size: 1rem;
+}
+input[type="text"]{
+  font-size: 16px;
+}
+}
