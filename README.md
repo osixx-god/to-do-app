@@ -10,7 +10,8 @@ A simple and responsive To-Do app built with React.
 - Saves tasks using localStorage
 
 ## 📸 Preview
-  <img width="1086" height="827" alt="image" src="https://github.com/user-attachments/assets/23ec5b0c-1bd3-47a8-b1a3-6f2683ecf609" />
+ <img width="400" height="336" alt="Screen Recording 2026-04-21 151508" src="https://github.com/user-attachments/assets/95e124f9-e7f4-4c6d-9b1f-50bea842d141" />
+
 
 
 ## 🛠️ Tech Stack
